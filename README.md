@@ -259,7 +259,7 @@ private:
 Logger::getInstance().log("Hello");
 ```
 
-> 📁 详细代码：[SingletonPattern/meyers_singleton.cpp](SingletonPattern/meyers_singleton.cpp)
+> 📁 详细代码：[5.1_SingletonPattern/meyers_singleton.cpp](5.1_SingletonPattern/meyers_singleton.cpp)
 
 ---
 
@@ -302,7 +302,7 @@ LightUIFactory light; renderUI(light);  // 浅色主题
 DarkUIFactory  dark;  renderUI(dark);   // 深色主题
 ```
 
-> 📁 详细代码：[FactoryPattern/abstract_factory.cpp](FactoryPattern/abstract_factory.cpp)
+> 📁 详细代码：[5.2_FactoryPattern/abstract_factory.cpp](5.2_FactoryPattern/abstract_factory.cpp)
 
 ---
 
@@ -352,7 +352,7 @@ auto cfg = ConfigBuilder()
     .build();  // 这里会校验 host/port/user 等
 ```
 
-> 📁 详细代码：[BuilderPattern/modern_builder.cpp](BuilderPattern/modern_builder.cpp)
+> 📁 详细代码：[5.3_BuilderPattern/modern_builder.cpp](5.3_BuilderPattern/modern_builder.cpp)
 
 ---
 
@@ -383,7 +383,7 @@ auto cfg = ConfigBuilder()
 - 配置系统：从配置档克隆多份用户工作区。
 - 大对象缓存：避免重复构造。
 
-> 📁 详细代码：[PrototypePattern/registry_prototype.cpp](PrototypePattern/registry_prototype.cpp)
+> 📁 详细代码：[5.4_PrototypePattern/registry_prototype.cpp](5.4_PrototypePattern/registry_prototype.cpp)
 
 ---
 
@@ -405,7 +405,7 @@ auto cfg = ConfigBuilder()
 - 线程池（`std::thread` 数量有限时复用）。
 - Socket 连接池、WebSocket 池。
 
-> 📁 详细代码：[ModernPatterns/object_pool.cpp](ModernPatterns/object_pool.cpp)
+> 📁 详细代码：[8_ModernPatterns/object_pool.cpp](8_ModernPatterns/object_pool.cpp)
 
 ---
 
@@ -437,7 +437,7 @@ auto cfg = ConfigBuilder()
 - 兼容旧 API 与新 API。
 - 包装遗留代码（Wrapper 模式）。
 
-> 📁 详细代码：[AdapterPattern/object_adapter.cpp](AdapterPattern/object_adapter.cpp)
+> 📁 详细代码：[6.1_AdapterPattern/object_adapter.cpp](6.1_AdapterPattern/object_adapter.cpp)
 
 ---
 
@@ -468,7 +468,7 @@ c1.draw();   // OpenGL: circle @(1,2) r=0.5
 c2.draw();   // Vulkan: circle @(3,4) r=1.5
 ```
 
-> 📁 详细代码：[BridgePattern/classic_bridge.cpp](BridgePattern/classic_bridge.cpp)
+> 📁 详细代码：[6.2_BridgePattern/classic_bridge.cpp](6.2_BridgePattern/classic_bridge.cpp)
 
 ---
 
@@ -497,7 +497,7 @@ c2.draw();   // Vulkan: circle @(3,4) r=1.5
 - GUI 控件树（按钮 vs 容器）。
 - 抽象语法树（AST）。
 
-> 📁 详细代码：[CompositePattern/safety_composite.cpp](CompositePattern/safety_composite.cpp)
+> 📁 详细代码：[6.3_CompositePattern/safety_composite.cpp](6.3_CompositePattern/safety_composite.cpp)
 
 ---
 
@@ -531,7 +531,7 @@ std::unique_ptr<Notifier> n =
 n->send("fire!");   // 依次走 Email -> SMS -> WeChat -> Slack
 ```
 
-> 📁 详细代码：[DecoratorPattern/classic_decorator.cpp](DecoratorPattern/classic_decorator.cpp)
+> 📁 详细代码：[6.4_DecoratorPattern/classic_decorator.cpp](6.4_DecoratorPattern/classic_decorator.cpp)
 
 ---
 
@@ -553,7 +553,7 @@ n->send("fire!");   // 依次走 Email -> SMS -> WeChat -> Slack
 - 订单系统（库存检查 + 支付 + 物流通知 → `placeOrder()`）。
 - 启动类（`Computer::start()` 调度 CPU、内存、磁盘）。
 
-> 📁 详细代码：[FacadePattern/classic_facade.cpp](FacadePattern/classic_facade.cpp)
+> 📁 详细代码：[6.5_FacadePattern/classic_facade.cpp](6.5_FacadePattern/classic_facade.cpp)
 
 ---
 
@@ -576,7 +576,7 @@ n->send("fire!");   // 依次走 Email -> SMS -> WeChat -> Slack
 - 棋盘游戏的所有棋子。
 - 线程池中的任务对象。
 
-> 📁 详细代码：[FlyweightPattern/classic_flyweight.cpp](FlyweightPattern/classic_flyweight.cpp)
+> 📁 详细代码：[6.6_FlyweightPattern/classic_flyweight.cpp](6.6_FlyweightPattern/classic_flyweight.cpp)
 
 ---
 
@@ -602,7 +602,7 @@ n->send("fire!");   // 依次走 Email -> SMS -> WeChat -> Slack
 - 远程代理：gRPC、RPC 框架。
 - 智能代理：智能指针、引用计数、AOP 拦截。
 
-> 📁 详细代码：[ProxyPattern/virtual_proxy.cpp](ProxyPattern/virtual_proxy.cpp)
+> 📁 详细代码：[6.7_ProxyPattern/virtual_proxy.cpp](6.7_ProxyPattern/virtual_proxy.cpp)
 
 ---
 
@@ -631,7 +631,7 @@ n->send("fire!");   // 依次走 Email -> SMS -> WeChat -> Slack
 - 异常处理链。
 - 数据处理 pipeline（解码 → 解压 → 解密 → 解析）。
 
-> 📁 详细代码：[ChainOfResponsibilityPattern/classic_chain.cpp](ChainOfResponsibilityPattern/classic_chain.cpp)
+> 📁 详细代码：[7.1_ChainOfResponsibilityPattern/classic_chain.cpp](7.1_ChainOfResponsibilityPattern/classic_chain.cpp)
 
 ---
 
@@ -657,7 +657,7 @@ n->send("fire!");   // 依次走 Email -> SMS -> WeChat -> Slack
 - 宏命令（一键"回家" = 关闭音响 + 启动扫地机器人 + 开灯）。
 - 事务系统（Command 模式 + 数据库回滚）。
 
-> 📁 详细代码：[CommandPattern/undo_command.cpp](CommandPattern/undo_command.cpp)
+> 📁 详细代码：[7.2_CommandPattern/undo_command.cpp](7.2_CommandPattern/undo_command.cpp)
 
 ---
 
@@ -680,7 +680,7 @@ n->send("fire!");   // 依次走 Email -> SMS -> WeChat -> Slack
 - 业务规则引擎（条件表达式）。
 - 自定义配置语法。
 
-> 📁 详细代码：[InterpreterPattern/expression_interpreter.cpp](InterpreterPattern/expression_interpreter.cpp)
+> 📁 详细代码：[7.3_InterpreterPattern/expression_interpreter.cpp](7.3_InterpreterPattern/expression_interpreter.cpp)
 
 ---
 
@@ -705,7 +705,7 @@ n->send("fire!");   // 依次走 Email -> SMS -> WeChat -> Slack
 - 编译器 AST 的访问（迭代器模式 + Visitor）。
 - 链式函数式操作（`map/filter/forEach`）。
 
-> 📁 详细代码：[IteratorPattern/external_iterator.cpp](IteratorPattern/external_iterator.cpp)
+> 📁 详细代码：[7.4_IteratorPattern/external_iterator.cpp](7.4_IteratorPattern/external_iterator.cpp)
 
 ---
 
@@ -723,7 +723,7 @@ n->send("fire!");   // 依次走 Email -> SMS -> WeChat -> Slack
 - 航空管制（飞机只与塔台交互）。
 - 微服务编排（Orchestrator 模式）。
 
-> 📁 详细代码：[MediatorPattern/classic_mediator.cpp](MediatorPattern/classic_mediator.cpp)
+> 📁 详细代码：[7.5_MediatorPattern/classic_mediator.cpp](7.5_MediatorPattern/classic_mediator.cpp)
 
 ---
 
@@ -746,7 +746,7 @@ n->send("fire!");   // 依次走 Email -> SMS -> WeChat -> Slack
 - 游戏存档。
 - 浏览器前进/后退。
 
-> 📁 详细代码：[MementoPattern/classic_memento.cpp](MementoPattern/classic_memento.cpp)
+> 📁 详细代码：[7.6_MementoPattern/classic_memento.cpp](7.6_MementoPattern/classic_memento.cpp)
 
 ---
 
@@ -771,7 +771,7 @@ n->send("fire!");   // 依次走 Email -> SMS -> WeChat -> Slack
 - GUI 事件系统、Node.js EventEmitter。
 - 跨模块通信（不直接 import 的两模块解耦）。
 
-> 📁 详细代码：[ObserverPattern/modern_observer.cpp](ObserverPattern/modern_observer.cpp)
+> 📁 详细代码：[7.7_ObserverPattern/modern_observer.cpp](7.7_ObserverPattern/modern_observer.cpp)
 
 ---
 
@@ -789,7 +789,7 @@ n->send("fire!");   // 依次走 Email -> SMS -> WeChat -> Slack
 - 文档编辑器状态（编辑、只读、预览）。
 - 游戏角色状态（站立、行走、攻击、受击）。
 
-> 📁 详细代码：[StatePattern/classic_state.cpp](StatePattern/classic_state.cpp)
+> 📁 详细代码：[7.8_StatePattern/classic_state.cpp](7.8_StatePattern/classic_state.cpp)
 
 ---
 
@@ -814,7 +814,7 @@ n->send("fire!");   // 依次走 Email -> SMS -> WeChat -> Slack
 - 压缩算法、加密算法切换。
 - 路径规划算法（Dijkstra / A* / BFS）。
 
-> 📁 详细代码：[StrategyPattern/modern_strategy.cpp](StrategyPattern/modern_strategy.cpp)
+> 📁 详细代码：[7.9_StrategyPattern/modern_strategy.cpp](7.9_StrategyPattern/modern_strategy.cpp)
 
 ---
 
@@ -836,7 +836,7 @@ n->send("fire!");   // 依次走 Email -> SMS -> WeChat -> Slack
 - 数据处理流水线（读取 → 解析 → 转换 → 写入，子类决定每步细节）。
 - 单元测试的 `setUp` / `tearDown`。
 
-> 📁 详细代码：[TemplateMethodPattern/classic_template.cpp](TemplateMethodPattern/classic_template.cpp)
+> 📁 详细代码：[7.10_TemplateMethodPattern/classic_template.cpp](7.10_TemplateMethodPattern/classic_template.cpp)
 
 ---
 
@@ -861,7 +861,7 @@ n->send("fire!");   // 依次走 Email -> SMS -> WeChat -> Slack
 - 多种序列化器（JSON / XML / YAML）。
 - 静态分析工具。
 
-> 📁 详细代码：[VisitorPattern/classic_visitor.cpp](VisitorPattern/classic_visitor.cpp)
+> 📁 详细代码：[7.11_VisitorPattern/classic_visitor.cpp](7.11_VisitorPattern/classic_visitor.cpp)
 
 ---
 
@@ -892,7 +892,7 @@ class Notification {
 };
 ```
 
-> 📁 详细代码：[ModernPatterns/dependency_injection.cpp](ModernPatterns/dependency_injection.cpp)
+> 📁 详细代码：[8_ModernPatterns/dependency_injection.cpp](8_ModernPatterns/dependency_injection.cpp)
 
 ---
 
@@ -904,13 +904,13 @@ class Notification {
 - 日志器、回调、默认策略。
 - 需要可选依赖时（提供 no-op 实现）。
 
-> 📁 详细代码：[ModernPatterns/null_object.cpp](ModernPatterns/null_object.cpp)
+> 📁 详细代码：[8_ModernPatterns/null_object.cpp](8_ModernPatterns/null_object.cpp)
 
 ---
 
 ### 8.3 Object Pool 对象池
 
-详见 [5.5](#55-object-pool-对象池模式)。在 [ModernPatterns/object_pool.cpp](ModernPatterns/object_pool.cpp) 中有独立实现，可与 [5.5](#) 的"创建型"角度对照学习。
+详见 [5.5](#55-object-pool-对象池模式)。在 [8_ModernPatterns/object_pool.cpp](8_ModernPatterns/object_pool.cpp) 中有独立实现，可与 [5.5](#) 的"创建型"角度对照学习。
 
 ---
 
@@ -922,7 +922,7 @@ class Notification {
 - DDD（领域驱动设计）中聚合根的持久化。
 - 单元测试时用 InMemoryRepository 替代真实数据库。
 
-> 📁 详细代码：[ModernPatterns/repository.cpp](ModernPatterns/repository.cpp)
+> 📁 详细代码：[8_ModernPatterns/repository.cpp](8_ModernPatterns/repository.cpp)
 
 ---
 
@@ -934,7 +934,7 @@ class Notification {
 - 跨模块通信，模块之间不直接 import。
 - 插件系统中第三方代码可订阅/发布事件。
 
-> 📁 详细代码：[ModernPatterns/event_bus.cpp](ModernPatterns/event_bus.cpp)
+> 📁 详细代码：[8_ModernPatterns/event_bus.cpp](8_ModernPatterns/event_bus.cpp)
 
 ---
 
@@ -946,7 +946,7 @@ class Notification {
 - **DI**：依赖由外部显式注入，测试友好，推荐。
 - **Service Locator**：客户端主动查询，简单但隐藏依赖关系，应慎用。
 
-> 📁 详细代码：[ModernPatterns/service_locator.cpp](ModernPatterns/service_locator.cpp)
+> 📁 详细代码：[8_ModernPatterns/service_locator.cpp](8_ModernPatterns/service_locator.cpp)
 
 ---
 
